@@ -1,0 +1,20 @@
+{"id": "alert-001", "input": "Line 501 Queen: minor delay near Broadview due to traffic congestion", "severity": "low", "cost_usd": 0.0027, "latency_ms": 742}
+{"id": "alert-002", "input": "Route 29 Dufferin: detour via Lansdowne, minor delays expected", "severity": "low", "cost_usd": 0.0029, "latency_ms": 688}
+{"id": "alert-003", "input": "Line 506 Carlton: brief holding at College Station, service resuming", "severity": "medium", "cost_usd": 0.0027, "latency_ms": 810}
+{"id": "alert-004", "input": "Route 96 Wilson: stop 9214 temporarily relocated 50m east", "severity": "low", "cost_usd": 0.0029, "latency_ms": 655}
+{"id": "alert-005", "input": "Line 504 King: streetcars short-turning at Church, minor delay", "severity": "low", "cost_usd": 0.0027, "latency_ms": 903}
+{"id": "alert-006", "input": "Route 35 Jane: minor schedule adjustment, buses every 8 minutes", "severity": "low", "cost_usd": 0.0029, "latency_ms": 731}
+{"id": "alert-007", "input": "Line 505 Dundas: slow zone near Ossington, expect 5 minute delay", "severity": "high", "cost_usd": 0.0027, "latency_ms": 794}
+{"id": "alert-008", "input": "Route 52 Lawrence West: minor detour at Culford due to watermain work", "severity": "low", "cost_usd": 0.0029, "latency_ms": 682}
+{"id": "alert-009", "input": "Line 510 Spadina: single-track operation near King, minor delays", "severity": "low", "cost_usd": 0.0027, "latency_ms": 758}
+{"id": "alert-010", "input": "Route 123 Sherway: stop change at Evans and Browns Line", "severity": "low", "cost_usd": 0.0029, "latency_ms": 641}
+{"id": "alert-011", "input": "Line 511 Bathurst: buses replacing streetcars this weekend, allow extra time", "severity": "critical", "cost_usd": 0.0027, "latency_ms": 977}
+{"id": "alert-012", "input": "Line 1 Yonge-University: delays up to 15 minutes between Bloor and Union, signal problem", "severity": "medium", "cost_usd": 0.0029, "latency_ms": 845}
+{"id": "alert-013", "input": "Route 32 Eglinton West: significant delays due to collision at Oakwood", "severity": "medium", "cost_usd": 0.0027, "latency_ms": 719}
+{"id": "alert-014", "input": "Line 2 Bloor-Danforth: trains turning back at Woodbine, mechanical issue", "severity": "high", "cost_usd": 0.0029, "latency_ms": 866}
+{"id": "alert-015", "input": "Route 504 King: 20 minute delays, disabled streetcar at Bathurst", "severity": "medium", "cost_usd": 0.0027, "latency_ms": 700}
+{"id": "alert-016", "input": "Line 3 Scarborough: reduced service, trains every 12 minutes instead of 6", "severity": "medium", "cost_usd": 0.0029, "latency_ms": 774}
+{"id": "alert-017", "input": "Route 39 Finch East: major detour via Victoria Park, delays up to 20 minutes", "severity": "medium", "cost_usd": 0.0027, "latency_ms": 828}
+{"id": "alert-018", "input": "Line 1: trains bypassing St Patrick station, maintenance work", "severity": "medium", "cost_usd": 0.0029, "latency_ms": 692}
+{"id": "alert-019", "input": "Line 2 Bloor-Danforth: no service between Kennedy and Warden, power off at track level", "severity": "high", "cost_usd": 0.0027, "latency_ms": 915}
+{"id": "alert-020", "input": "All routes: severe weather, expect major system-wide delays and cancellations", "severity": "high", "cost_usd": 0.0029, "latency_ms": 938}

@@ -1,0 +1,42 @@
+version: 1
+
+column:
+  name: severity
+  description: "GTFS-RT service alert severity classification"
+
+data:
+  outputs: outputs.jsonl    # enriched rows from the candidate run being gated
+  golden: golden.json       # hand-labeled truth
+  baseline: baseline.json   # blessed distribution (written by `assay baseline`)
+
+runner:
+  mode: fixture             # v0.1: outputs are read from disk; no LLM call
+  # command: "python classify.py"     # planned — see BACKLOG.md
+  # callable: "myproject.enrich:run"  # planned — see BACKLOG.md
+
+# Each check emits pass / warn / fail. The gate exits non-zero only on a
+# blocking fail; `on_fail: warn` makes a family advisory. Thresholds are
+# strict `>` comparisons: a value exactly at the threshold passes.
+# `field` defaults to column.name (severity) in every family.
+checks:
+  contract:                 # deterministic — no LLM call
+    type: string
+    allowed: [low, medium, high]   # catches a hallucinated category
+    required: true
+    on_fail: fail
+  golden:                   # regression vs labeled truth
+    key: id
+    max_changed: 1          # fail if more than 1 golden row changed
+    on_fail: fail
+  distribution:             # statistical drift vs baseline
+    classes: [low, medium, high]
+    max_class_delta_pts: 10 # fail if any class share moves > 10pts
+    unknown_label: other    # any value outside `classes` counts here
+    max_unknown_pct: 5      # fail if unknown/other share > 5%
+    on_fail: fail
+  budget:                   # cost/latency per row vs ceiling
+    cost_field: cost_usd
+    latency_field: latency_ms
+    max_cost_per_row: 0.0025
+    max_avg_latency_ms: 1200
+    on_fail: warn           # advisory: over budget flags but does not block

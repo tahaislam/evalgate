@@ -1,0 +1,12 @@
+{
+  "generated_from": "outputs.jsonl",
+  "n": 20,
+  "distribution": {
+    "severity": {
+      "low": 55.0,
+      "medium": 35.0,
+      "high": 10.0,
+      "other": 0.0
+    }
+  }
+}
